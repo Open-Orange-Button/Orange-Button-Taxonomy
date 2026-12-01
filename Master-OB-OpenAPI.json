@@ -8744,9 +8744,6 @@
           },
           "Description": {
             "$ref": "#/components/schemas/Description"
-          },
-          "IdentifierType": {
-            "$ref": "#/components/schemas/IdentifierType"
           }
         }
       },
@@ -8764,10 +8761,11 @@
           {
             "type": "object",
             "description": "A unique identifier for a record or dataset.",
-            "x-ob-item-type": "StringItemType",
+            "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
+              "Unit": "UUID",
               "Value": "be3827bd-0b57-4990-a757-7ee13348356f"
             }
           }
@@ -11594,23 +11592,6 @@
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
               "Value": "tok_1Ne36S2eZvKYlo2CsVv8aURt"
-            }
-          }
-        ]
-      },
-      "IdentifierType": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/TaxonomyElementString"
-          },
-          {
-            "type": "object",
-            "description": "The IdentifierType describes the format of an Identifier.",
-            "x-ob-item-type": "IdentifierTypeItemType",
-            "x-ob-item-type-group": "",
-            "x-ob-usage-tips": "",
-            "x-ob-sample-value": {
-              "Unit": "UUID"
             }
           }
         ]
