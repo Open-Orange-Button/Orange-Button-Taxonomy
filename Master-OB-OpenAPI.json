@@ -13576,7 +13576,7 @@
           },
           {
             "type": "object",
-            "description": "The note that is the tail or end of an edge in a graph.",
+            "description": "The node that is the tail or end of an edge in a graph.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
