@@ -12407,21 +12407,6 @@
           }
         ]
       },
-      "IssueID": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/TaxonomyElementString"
-          },
-          {
-            "type": "object",
-            "description": "A user-defined identifier for an OMIssue",
-            "x-ob-item-type": "StringItemType",
-            "x-ob-item-type-group": "",
-            "x-ob-usage-tips": "",
-            "x-ob-sample-value": {}
-          }
-        ]
-      },
       "OMIssue": {
         "type": "object",
         "description": "A record of a condition of a PV system or equipment that may merit investigation or action.",
