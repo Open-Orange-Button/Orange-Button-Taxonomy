@@ -55,16 +55,8 @@ function getValueOpenAPIType(input) {
 }
 
 function OpenAPITypecheck(value, type) {
-  if (type.isArray) {
-    return Array.isArray(value) && value.length > 0
-      && value.every(v => OpenAPITypecheckNotArray(v, type.type));
-  }
-  return OpenAPITypecheckNotArray(value, type.type);
-}
-
-function OpenAPITypecheckNotArray(value, type) {
   if (type === 'number') {
-    return !Number.isNaN(value);
+    return Number.isFinite(value);
   } else if (type === 'string') {
     return typeof value === 'string';
   } else if (type === 'boolean') {
@@ -100,7 +92,8 @@ function validateUnit(input, taxonomy, addResult) {
         let itemTypeGroupDef = taxonomy['x-ob-item-type-groups'][itemTypeGroup];
         if (!itemTypeUnits[sampleValueUnit]) {
           addResult(`The item type '${itemType}' does not define the unit '${sampleValueUnit}'.`);
-        } else if (itemTypeGroupDef && !itemTypeGroupDef.group.includes(sampleValueUnit)) {
+        }
+        if (itemTypeGroupDef && !itemTypeGroupDef.group.includes(sampleValueUnit)) {
           addResult(`The item type group '${itemTypeGroup}' does not define the unit '${sampleValueUnit}'.`)
         }
       } else {
@@ -119,33 +112,42 @@ function validateValue(input, taxonomy, addResult) {
   let sampleValue = getSampleValue(input);
   let itemType = getItemType(input);
   if (itemType && primitive in sampleValue) {
-    let itemTypeDef = taxonomy['x-ob-item-types'][itemType];
-    if (!itemTypeDef) {
+    if (!taxonomy['x-ob-item-types'][itemType]) {
       // ignore if item type does not exist, this is checked separately
       return;
     }
-    let itemTypeEnums = itemTypeDef['enums'];
     let sampleValueValue = sampleValue[primitive];
-    let OpenAPIType = getValueOpenAPIType(input);
-    if (!OpenAPITypecheck(sampleValueValue, OpenAPIType)) {
-      if (OpenAPIType.isArray) {
-          addResult(`Must be an array of type ${OpenAPIType.type}, but the array contains this item: ${sampleValueValue}`);
-      } else {
-          addResult(`Must be of type ${OpenAPIType.type}. Value: ${sampleValueValue}`);
-      }
-    } else if (OpenAPIType.type === 'string' && sampleValueValue.length === 0) {
-      addResult(`Must not be an empty string.`);
-    } else if (itemTypeEnums && !validatorOptions.enumItemTypeIgnoreList.includes(itemType)) {
-      let itemTypeGroup = getItemTypeGroup(input);
-      let itemTypeGroupDef = taxonomy['x-ob-item-type-groups'][itemTypeGroup];
-      if (!itemTypeEnums[sampleValueValue]) {
-        addResult(`The item type '${itemType} does not define the enum '${sampleValueValue}'.`);
-      } else if (itemTypeGroupDef && !itemTypeGroupDef.group.includes(sampleValueValue)) {
-        addResult(`The item type group '${itemTypeGroup}' does not define the enum '${sampleValueValue}'.`)
-      }
+    let { isArray, type } = getValueOpenAPIType(input);
+    if (!isArray) {
+      validateSingleValue(sampleValueValue, type, input, taxonomy, addResult);
+    } else if (!Array.isArray(sampleValueValue) || sampleValueValue.length === 0) {
+      addResult(`Must be a nonempty array of type ${type}. Value: ${JSON.stringify(sampleValueValue)}`);
     } else {
-      ValueValidators.forEach(v => v(sampleValueValue, itemType, addResult));
+      sampleValueValue.forEach((v, i) =>
+        validateSingleValue(v, type, input, taxonomy, m => addResult(`Array item ${i}: ${m}`)));
     }
+  }
+}
+
+// Validates a non-array Value, or one item of an array Value.
+function validateSingleValue(value, type, input, taxonomy, addResult) {
+  let itemType = getItemType(input);
+  let itemTypeEnums = taxonomy['x-ob-item-types'][itemType]['enums'];
+  if (!OpenAPITypecheck(value, type)) {
+    addResult(`Must be of type ${type}. Value: ${value}`);
+  } else if (type === 'string' && value.length === 0) {
+    addResult(`Must not be an empty string.`);
+  } else if (itemTypeEnums && !validatorOptions.enumItemTypeIgnoreList.includes(itemType)) {
+    let itemTypeGroup = getItemTypeGroup(input);
+    let itemTypeGroupDef = taxonomy['x-ob-item-type-groups'][itemTypeGroup];
+    if (!itemTypeEnums[value]) {
+      addResult(`The item type '${itemType}' does not define the enum '${value}'.`);
+    }
+    if (itemTypeGroupDef && !itemTypeGroupDef.group.includes(value)) {
+      addResult(`The item type group '${itemTypeGroup}' does not define the enum '${value}'.`);
+    }
+  } else {
+    ValueValidators.forEach(v => v(value, itemType, addResult));
   }
 }
 
