@@ -149,8 +149,8 @@
           "DeviceName": {
             "$ref": "#/components/schemas/DeviceName"
           },
-          "DeviceUUID": {
-            "$ref": "#/components/schemas/DeviceUUID"
+          "DeviceID": {
+            "$ref": "#/components/schemas/DeviceID"
           },
           "IsMaintainable": {
             "$ref": "#/components/schemas/IsMaintainable"
@@ -12166,8 +12166,8 @@
           "AssemblyName": {
             "$ref": "#/components/schemas/AssemblyName"
           },
-          "AssemblyUUID": {
-            "$ref": "#/components/schemas/AssemblyUUID"
+          "AssemblyID": {
+            "$ref": "#/components/schemas/AssemblyID"
           },
           "IsMaintainable": {
             "$ref": "#/components/schemas/IsMaintainable"
@@ -12223,8 +12223,8 @@
           "ComponentName": {
             "$ref": "#/components/schemas/ComponentName"
           },
-          "ComponentUUID": {
-            "$ref": "#/components/schemas/ComponentUUID"
+          "ComponentID": {
+            "$ref": "#/components/schemas/ComponentID"
           },
           "IsMaintainable": {
             "$ref": "#/components/schemas/IsMaintainable"
@@ -12335,7 +12335,7 @@
           }
         ]
       },
-      "AssemblyUUID": {
+      "AssemblyID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -12353,7 +12353,7 @@
           }
         ]
       },
-      "ComponentUUID": {
+      "ComponentID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -12371,7 +12371,7 @@
           }
         ]
       },
-      "DeviceUUID": {
+      "DeviceID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -12389,7 +12389,7 @@
           }
         ]
       },
-      "IssueUUID": {
+      "IssueID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -12429,8 +12429,8 @@
           "IssueID": {
             "$ref": "#/components/schemas/IssueID"
           },
-          "IssueUUID": {
-            "$ref": "#/components/schemas/IssueUUID"
+          "IssueID": {
+            "$ref": "#/components/schemas/IssueID"
           },
           "ImpactSafety": {
             "$ref": "#/components/schemas/ImpactSafety"
@@ -13428,7 +13428,7 @@
           }
         ]
       },
-      "TopologyUUID": {
+      "TopologyID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -13446,7 +13446,7 @@
           }
         ]
       },
-      "NodeUUID": {
+      "NodeID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -13467,8 +13467,8 @@
       "Node": {
         "description": "A node is an element of a PVCollada file that describes geospatial positions and mechanical relationships.",
         "properties": {
-          "NodeUUID": {
-            "$ref": "#/components/schemas/NodeUUID"
+          "NodeID": {
+            "$ref": "#/components/schemas/NodeID"
           },
           "Description": {
             "$ref": "#/components/schemas/Description"
@@ -13489,8 +13489,8 @@
           "TopologyType": {
             "$ref": "#/components/schemas/TopologyType"
           },
-          "TopologyUUID": {
-            "$ref": "#/components/schemas/TopologyUUID"
+          "TopologyID": {
+            "$ref": "#/components/schemas/TopologyID"
           },
           "Description": {
             "$ref": "#/components/schemas/Description"
@@ -13558,11 +13558,11 @@
         "type": "object",
         "description": "A pair of nodes that define an edge in a graph.",
         "properties": {
-          "HeadNodeUUID": {
-            "$ref": "#/components/schemas/HeadNodeUUID"
+          "HeadNodeID": {
+            "$ref": "#/components/schemas/HeadNodeID"
           },
-          "TailNodeUUID": {
-            "$ref": "#/components/schemas/TailNodeUUID"
+          "TailNodeID": {
+            "$ref": "#/components/schemas/TailNodeID"
           }
         }
       },
@@ -13572,7 +13572,7 @@
           "$ref": "#/components/schemas/Edge"
         }
       },
-      "HeadNodeUUID": {
+      "HeadNodeID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
@@ -13587,7 +13587,7 @@
           }
         ]
       },
-      "TailNodeUUID": {
+      "TailNodeID": {
         "allOf": [
           {
             "$ref": "#/components/schemas/TaxonomyElementString"
