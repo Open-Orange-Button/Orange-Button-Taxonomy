@@ -7386,7 +7386,7 @@
           {
             "type": "object",
             "description": "Legal Entity Identifier (LEI) of the entity.",
-            "x-ob-item-type": "LegalEntityIdentifierItemType",
+            "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
               "Value": "254900HROIFWPRGM1V77"
@@ -16421,9 +16421,6 @@
     },
     "Token": {
       "description": "Enum source prefixes: xs"
-    },
-    "LegalEntityIdentifierItemType": {
-      "description": "Enum source prefixes: dei"
     },
     "DecimalItemType": {
       "description": "Enum source prefixes: stdi"
