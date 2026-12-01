@@ -2198,7 +2198,7 @@
           },
           {
             "type": "object",
-            "description": "The uuid of the FeeStructure",
+            "description": "The identifier of the FeeStructure",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-sample-value": {
               "Unit": "UUID",
