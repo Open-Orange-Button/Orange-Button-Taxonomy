@@ -1224,7 +1224,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the location.",
+            "description": "The identifier of the location",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -1241,7 +1241,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the address.",
+            "description": "The identifier of the address",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -1258,7 +1258,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the contact.",
+            "description": "The identifier of the contact",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -1791,7 +1791,7 @@
           },
           {
             "type": "object",
-            "description": "The ID of the structure",
+            "description": "The identifier of the structure",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -2175,7 +2175,7 @@
           },
           {
             "type": "object",
-            "description": "The ID of a particular fee",
+            "description": "The identifier of a particular fee",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-sample-value": {
               "Unit": "UUID",
@@ -2198,7 +2198,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the FeeStructure",
+            "description": "The identifier of the fee structure",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-sample-value": {
               "Unit": "UUID",
@@ -2393,7 +2393,7 @@
           },
           {
             "type": "object",
-            "description": "An ID for the Checklist question",
+            "description": "The identifier of the checklist question",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -2444,7 +2444,7 @@
           },
           {
             "type": "object",
-            "description": "The ID of the transaction line",
+            "description": "The identifier of the transaction line",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -2461,7 +2461,7 @@
           },
           {
             "type": "object",
-            "description": "The ID of the transaction",
+            "description": "The identifier of the transaction",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -2583,7 +2583,7 @@
           },
           {
             "type": "object",
-            "description": "The ID of the Tariff",
+            "description": "The identifier of the tariff",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -3705,7 +3705,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the ServiceType",
+            "description": "The identifier of the service type",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -3916,7 +3916,7 @@
           },
           {
             "type": "object",
-            "description": "Universally unique identifier for the site.",
+            "description": "The identifier of the site",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -4700,7 +4700,7 @@
           },
           {
             "type": "object",
-            "description": "Assessors parcel number, or APN, which is a number assigned to parcels of real property by the tax assessor of a particular jurisdiction for purposes of identification and record-keeping.",
+            "description": "The assessors parcel number, or APN, which is a number assigned to parcels of real property by the tax assessor of a particular jurisdiction for purposes of identification and record-keeping.",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -4887,7 +4887,7 @@
           },
           {
             "type": "object",
-            "description": "Identifier of the municipal authority, for example, town, city or county, that has jurisdiction to define local code requirements.",
+            "description": "The identifier of the municipal authority. The municipal authority, for example, town, city or county, has jurisdiction to define local code requirements.",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -5276,7 +5276,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier of a specific string",
+            "description": "The identifier of a specific PV string",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -5330,7 +5330,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the roofplane",
+            "description": "The identifier of the roof plane",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -5601,7 +5601,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier of a specific PV array",
+            "description": "The identifier of a specific PV array",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -6552,7 +6552,7 @@
           },
           {
             "type": "object",
-            "description": "Universally Unique Identifier for the Warranty",
+            "description": "The identifier of the warranty",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -7385,7 +7385,7 @@
           },
           {
             "type": "object",
-            "description": "Legal Entity Identifier (LEI) of the entity.",
+            "description": "The Legal Entity Identifier (LEI) of the entity.",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -7402,7 +7402,7 @@
           },
           {
             "type": "object",
-            "description": "Tax identification number of the entity.",
+            "description": "The tax identification number of the entity.",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -8366,7 +8366,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a contract",
+            "description": "The identifier of a contract",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -8456,7 +8456,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a portfolio.",
+            "description": "The identifier of a portfolio",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -8474,7 +8474,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a project",
+            "description": "The identifier of a project",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -8760,7 +8760,7 @@
           },
           {
             "type": "object",
-            "description": "A unique identifier for a record or dataset.",
+            "description": "The identifier of a record or dataset",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9138,7 +9138,7 @@
           },
           {
             "type": "object",
-            "description": "Generic identifier of a system.",
+            "description": "The identifier of a system",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9343,7 +9343,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a forecast",
+            "description": "The identifier of a forecast",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9491,7 +9491,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for the device, system, portfolio, region, etc.",
+            "description": "The identifier of the scope. The scope can be a device, system, portfolio, region, etc.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9623,7 +9623,7 @@
           },
           {
             "type": "object",
-            "description": "Universally unique identifier for the job.",
+            "description": "The identifier of the job",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9744,7 +9744,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of the delegated AHJ that has the authority to issue permits for PV and Battery Systems within this jurisdiction.",
+            "description": "The identifier of the delegated AHJ. The delegated AHJ has the authority to issue permits for PV and Battery Systems within this jurisdiction.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -9891,7 +9891,7 @@
           },
           {
             "type": "object",
-            "description": "A unique identifier for a specific InsurancePolicy.",
+            "description": "The identifier of a specific insurance policy",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -10479,7 +10479,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for an energy model.",
+            "description": "The identifier of an energy model",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -10496,7 +10496,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for an operating report.",
+            "description": "The identifier of an operating report",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -10787,7 +10787,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier for the Product.",
+            "description": "The identifier of the product",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -11136,7 +11136,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of this TimeEntry",
+            "description": "The identifier of this time entry",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -11225,7 +11225,7 @@
           },
           {
             "type": "object",
-            "description": "A unique identifier for the Laborer",
+            "description": "The identifier of the laborer",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -11357,7 +11357,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the CustomElement as represented in the host environment.",
+            "description": "The identifier of the custom element as represented in the host environment",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -11908,7 +11908,7 @@
           },
           {
             "type": "object",
-            "description": "A unique identifier for a failure record",
+            "description": "The identifier of a failure record",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -12323,7 +12323,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for an Assembly",
+            "description": "The identifier of an assembly",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -12341,7 +12341,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a component",
+            "description": "The identifier of a component",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -12359,7 +12359,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for an individual piece of equipment.",
+            "description": "The identifier of an individual piece of equipment",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "Use SerialNum for the manufacturer's serial number.",
             "x-ob-sample-value": {
@@ -12377,7 +12377,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a OMIssue",
+            "description": "The identifier of an OM issue",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -12566,7 +12566,7 @@
           },
           {
             "type": "object",
-            "description": "This concept provides a cryptographically secure identity for a device and originates from the distributed ledger or blockchain technologies. The Cryptographic Key ID is derived from an asymmetric private/public key pair, typically generated on the device itself and stored securely, preferably in a hardware-secured environment like a Secure Element (SE). Private keys remain within this secure environment to prevent exposure. The CryptographicKeyID consists of a type identifier, the hash output of public-key-material, and optionally, a CRC check for error detection, ensuring uniqueness and integrity.",
+            "description": "The identifier of the cryptographic key. This concept provides a cryptographically secure identity for a device and originates from the distributed ledger or blockchain technologies. The Cryptographic Key ID is derived from an asymmetric private/public key pair, typically generated on the device itself and stored securely, preferably in a hardware-secured environment like a Secure Element (SE). Private keys remain within this secure environment to prevent exposure. The CryptographicKeyID consists of a type identifier, the hash output of public-key-material, and optionally, a CRC check for error detection, ensuring uniqueness and integrity.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "For more info see: https://github.com/Lumian-Foundation/ckid-documentation/tree/main Lumian Foundation is a not-pro-profit Standards organization spun off from SunSpec.",
@@ -13398,7 +13398,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a topology.",
+            "description": "The identifier of a topology",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13416,7 +13416,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for a Node, which is an element of a topology.",
+            "description": "The identifier of a node. A node is an element of a topology.",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13479,7 +13479,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for an object in a PVCollada file.",
+            "description": "The identifier of an object in a PVCollada file",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13494,7 +13494,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a PVCollada file.",
+            "description": "The identifier of a PVCollada file",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13542,7 +13542,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier for the node that is the head or start of an edge in a graph.",
+            "description": "The identifier of the head node. The head node is the head or start of an edge in a graph.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13557,7 +13557,7 @@
           },
           {
             "type": "object",
-            "description": "The node that is the tail or end of an edge in a graph.",
+            "description": "The identifier of the tail node. The tail node is the tail or end of an edge in a graph.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13572,7 +13572,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier for the Loan object",
+            "description": "The identifier of the loan object",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13815,7 +13815,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier for the Service Provider",
+            "description": "The identifier of the service provider",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -13864,7 +13864,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier for the Service Requester",
+            "description": "The identifier of the service requester",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14000,7 +14000,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier that represents the Aggregator.",
+            "description": "The identifier of the aggregator",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14080,7 +14080,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier that represents the CertificationAgency.",
+            "description": "The identifier of the certification agency",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14097,7 +14097,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier for the HOA.",
+            "description": "The identifier of the HOA",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14114,7 +14114,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Installer.",
+            "description": "The identifier of the installer",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14131,7 +14131,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Insurer.",
+            "description": "The identifier of the insurer",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14165,7 +14165,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Originator",
+            "description": "The identifier of the originator",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14182,7 +14182,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Owner.",
+            "description": "The identifier of the owner",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14199,7 +14199,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Preparer.",
+            "description": "The identifier of the preparer",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14216,7 +14216,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Test Lab.",
+            "description": "The identifier of the test lab",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14233,7 +14233,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Utility.",
+            "description": "The identifier of the utility",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -14345,7 +14345,7 @@
           },
           {
             "type": "object",
-            "description": "Unique identifier of the Qualifying Agency.",
+            "description": "The identifier of the qualifying agency",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -15373,7 +15373,7 @@
           },
           {
             "type": "object",
-            "description": "Identifier for a ChecklistTemplate",
+            "description": "The identifier of a checklist template",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -15444,7 +15444,7 @@
           },
           {
             "type": "object",
-            "description": "Identifier for the maintainer of a ChecklistTemplate",
+            "description": "The identifier of the maintainer of a checklist template",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -15613,7 +15613,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for an event.",
+            "description": "The identifier of an event",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -15770,7 +15770,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a product declaration",
+            "description": "The identifier of a product declaration",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -15992,7 +15992,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a Manufacturer",
+            "description": "The identifier of a manufacturer",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -16120,7 +16120,7 @@
           },
           {
             "type": "object",
-            "description": "An identifier for a hardware BOM",
+            "description": "The identifier of a hardware BOM",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -16236,7 +16236,7 @@
           },
           {
             "type": "object",
-            "description": "Supply Chain and Asset Traceability for the Electric Grid (SCATE) Unique Identifier as described in IEEE P3476.",
+            "description": "The Supply Chain and Asset Traceability for the Electric Grid (SCATE) Unique Identifier as described in IEEE P3476.",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "UID means Unique Identifier across all manufacturers.",
