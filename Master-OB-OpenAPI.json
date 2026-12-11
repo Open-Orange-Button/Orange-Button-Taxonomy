@@ -3201,18 +3201,21 @@
           "$ref": "#/components/schemas/AHJInspection"
         }
       },
-      "PermitIssueMethod": {
+      "PermitIssueMethods": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "The method by which the permit is issued",
+            "description": "The methods by which the permit is issued",
             "x-ob-item-type": "PermitIssueMethodItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
-              "Value": "Email"
+              "Value": [
+                "Email",
+                "InPerson"
+              ]
             },
             "x-ob-item-type-group": ""
           }
@@ -3510,12 +3513,6 @@
             "x-ob-item-type-group": ""
           }
         ]
-      },
-      "PermitIssueMethods": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/PermitIssueMethod"
-        }
       },
       "Service": {
         "type": "object",
