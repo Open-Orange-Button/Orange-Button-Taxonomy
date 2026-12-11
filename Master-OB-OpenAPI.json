@@ -490,11 +490,14 @@
           "AlternativeIdentifiers": {
             "$ref": "#/components/schemas/AlternativeIdentifiers"
           },
-          "SystemBatteries": {
-            "$ref": "#/components/schemas/SystemBatteries"
+          "Systems": {
+            "$ref": "#/components/schemas/Systems"
           },
-          "SystemPVs": {
-            "$ref": "#/components/schemas/SystemPVs"
+          "PVSystems": {
+            "$ref": "#/components/schemas/PVSystems"
+          },
+          "BatterySystems": {
+            "$ref": "#/components/schemas/BatterySystems"
           },
           "CustomElements": {
             "$ref": "#/components/schemas/CustomElements"
@@ -1491,7 +1494,7 @@
       },
       "ProdLineItem": {
         "type": "object",
-        "description": "A product used within a SystemPV and the quantity of that product",
+        "description": "A product used within a PV system and the quantity of that product",
         "properties": {
           "Product": {
             "$ref": "#/components/schemas/Product"
@@ -1511,12 +1514,21 @@
         },
         "x-ob-usage-tips": ""
       },
-      "SystemPVs": {
+      "Systems": {
+        "description": "An array that contains objects subclassing System. Set each object's SystemType to indicate the kind of system it is.",
         "type": "array",
         "items": {
           "$ref": "#/components/schemas/SystemPV"
         },
-        "x-ob-usage-tips": ""
+        "x-ob-usage-tips": "The Systems array can contain, for example, a SystemPV object with its SystemType set to \"PV\"."
+      },
+      "PVSystems": {
+        "description": "Deprecated. Use Systems, an array that contains objects subclassing System. To express a SystemPV object in Systems, set SystemType to \"PV\".",
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/SystemPV"
+        },
+        "x-ob-usage-tips": "Deprecated. Use Systems, an array that contains objects subclassing System. To express a SystemPV object in Systems, set SystemType to \"PV\"."
       },
       "ProjectedSavingsAmt": {
         "allOf": [
@@ -1545,7 +1557,7 @@
           },
           {
             "type": "object",
-            "description": "The status of the operation of the SystemPV",
+            "description": "The status of the operation of the PV system",
             "x-ob-item-type": "SystemStateItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -1562,7 +1574,7 @@
           },
           {
             "type": "object",
-            "description": "The status of the operation of the SystemPV",
+            "description": "The status of the operation of the PV system",
             "x-ob-item-type": "OperationalPhaseItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -3076,7 +3088,7 @@
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
-              "Value": "Attempt to set field Site.SystemPVs[0].EnergyPredictions[0].EnergyAC.StartTime to invalid date format. ISO date format expected. ( YYYY-MM-DD )"
+              "Value": "Invalid date format. ISO date format expected. ( YYYY-MM-DD )"
             },
             "x-ob-item-type-group": ""
           }
@@ -3281,11 +3293,13 @@
           }
         ]
       },
-      "SystemBatteries": {
+      "BatterySystems": {
+        "description": "Deprecated. Use Systems, an array that contains objects subclassing System. To express a SystemBattery object in Systems, set SystemType to \"Battery\".",
         "type": "array",
         "items": {
           "$ref": "#/components/schemas/SystemBattery"
-        }
+        },
+        "x-ob-usage-tips": "Deprecated. Use Systems, an array that contains objects subclassing System. To express a SystemBattery object in Systems, set SystemType to \"Battery\"."
       },
       "Loan": {
         "type": "object",
@@ -5361,7 +5375,7 @@
       },
       "PVArray": {
         "type": "object",
-        "description": "An array of modules within a SystemPV that have a common orientation. Sometimes referred to as 'Module Group'",
+        "description": "An array of modules within a PV system that have a common orientation. Sometimes referred to as 'Module Group'",
         "properties": {
           "PVStrings": {
             "$ref": "#/components/schemas/PVStrings"
@@ -5406,7 +5420,7 @@
       },
       "PVString": {
         "type": "object",
-        "description": "A string of Modules within a SystemPV",
+        "description": "A string of Modules within a PV system",
         "properties": {
           "Devices": {
             "$ref": "#/components/schemas/Devices"
@@ -5458,7 +5472,7 @@
       },
       "ProductLineItem": {
         "type": "object",
-        "description": "A product used within a SystemPV and the quantity of that product",
+        "description": "A product used within a PV system and the quantity of that product",
         "properties": {
           "Product": {
             "$ref": "#/components/schemas/Product"
@@ -18633,23 +18647,23 @@
       "description": "",
       "enums": {
         "SystemPV": {
-          "label": "",
+          "label": "PV system",
           "description": ""
         },
         "Storage": {
-          "label": "",
+          "label": "Storage",
           "description": ""
         },
         "PVStorage": {
-          "label": "",
+          "label": "PV storage",
           "description": ""
         },
         "Wind": {
-          "label": "",
+          "label": "Wind",
           "description": ""
         },
         "EVChargingStation": {
-          "label": "",
+          "label": "EV charging station",
           "description": ""
         }
       }
@@ -20245,7 +20259,7 @@
           "description": ""
         },
         "SystemPV": {
-          "label": "SystemPV",
+          "label": "PV system",
           "description": ""
         },
         "Structure": {
@@ -21791,7 +21805,7 @@
           "description": ""
         },
         "SystemPV": {
-          "label": "SystemPV",
+          "label": "PV system",
           "description": ""
         },
         "Portfolio": {
@@ -21824,7 +21838,7 @@
           "description": ""
         },
         "SystemPV": {
-          "label": "SystemPV",
+          "label": "PV system",
           "description": ""
         },
         "Site": {
