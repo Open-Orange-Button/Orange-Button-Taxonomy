@@ -490,8 +490,8 @@
           "AlternativeIdentifiers": {
             "$ref": "#/components/schemas/AlternativeIdentifiers"
           },
-          "BatterySystems": {
-            "$ref": "#/components/schemas/BatterySystems"
+          "SystemBatteries": {
+            "$ref": "#/components/schemas/SystemBatteries"
           },
           "PVSystems": {
             "$ref": "#/components/schemas/PVSystems"
@@ -3281,10 +3281,10 @@
           }
         ]
       },
-      "BatterySystems": {
+      "SystemBatteries": {
         "type": "array",
         "items": {
-          "$ref": "#/components/schemas/BatterySystem"
+          "$ref": "#/components/schemas/SystemBattery"
         }
       },
       "Loan": {
@@ -9258,7 +9258,7 @@
           }
         ]
       },
-      "BatterySystem": {
+      "SystemBattery": {
         "allOf": [
           {
             "$ref": "#/components/schemas/System"
