@@ -5815,14 +5815,14 @@
           }
         ]
       },
-      "Tag": {
+      "Tags": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "A tag, keyword or label.",
+            "description": "Tags, keywords or labels.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -6526,12 +6526,6 @@
         "type": "array",
         "items": {
           "$ref": "#/components/schemas/Package"
-        }
-      },
-      "Tags": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/Tag"
         }
       },
       "WarrantyType": {
