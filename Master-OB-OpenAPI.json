@@ -7642,12 +7642,6 @@
           }
         ]
       },
-      "EntityRoles": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/EntityRole"
-        }
-      },
       "Installer": {
         "allOf": [
           {
