@@ -15214,10 +15214,19 @@
         }
       },
       "LineFrequencies": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/LineFrequency"
-        }
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
+          },
+          {
+            "type": "object",
+            "description": "Frequencies (Hz) of a AC power device or system. Nominal or Targeted Line Frequencies.",
+            "x-ob-item-type": "LineFrequencyItemType",
+            "x-ob-item-type-group": "",
+            "x-ob-usage-tips": "",
+            "x-ob-sample-value": {}
+          }
+        ]
       },
       "Rotation": {
         "allOf": [
