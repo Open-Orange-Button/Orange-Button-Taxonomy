@@ -1518,7 +1518,7 @@
         "description": "An array that contains objects subclassing System. Set each object's SystemType to indicate the kind of system it is.",
         "type": "array",
         "items": {
-          "$ref": "#/components/schemas/SystemPV"
+          "$ref": "#/components/schemas/System"
         },
         "x-ob-usage-tips": "The Systems array can contain, for example, a SystemPV object with its SystemType set to \"PV\"."
       },
