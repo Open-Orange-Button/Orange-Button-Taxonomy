@@ -9891,7 +9891,7 @@
           },
           {
             "type": "object",
-            "description": "The identifier of a specific insurance policy",
+            "description": "The identifier of an insurance policy",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
