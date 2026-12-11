@@ -3262,23 +3262,20 @@
         }
       },
       "AnswerOptions": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/AnswerOption"
-        }
-      },
-      "AnswerOption": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "An option for the answer to a question",
+            "description": "The options for the answer to a question",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "Used for enumerated list values for selectable dropdown lists or multi-select questions",
             "x-ob-sample-value": {
-              "Value": "Customer Selection 1"
+              "Value": [
+                "Customer Selection 1",
+                "Customer Selection 2"
+              ]
             },
             "x-ob-item-type-group": ""
           }
