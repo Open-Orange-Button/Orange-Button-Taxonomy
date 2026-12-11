@@ -493,8 +493,8 @@
           "SystemBatteries": {
             "$ref": "#/components/schemas/SystemBatteries"
           },
-          "PVSystems": {
-            "$ref": "#/components/schemas/PVSystems"
+          "SystemPVs": {
+            "$ref": "#/components/schemas/SystemPVs"
           },
           "CustomElements": {
             "$ref": "#/components/schemas/CustomElements"
@@ -1491,7 +1491,7 @@
       },
       "ProdLineItem": {
         "type": "object",
-        "description": "A product used within a PVSystem and the quantity of that product",
+        "description": "A product used within a SystemPV and the quantity of that product",
         "properties": {
           "Product": {
             "$ref": "#/components/schemas/Product"
@@ -1511,10 +1511,10 @@
         },
         "x-ob-usage-tips": ""
       },
-      "PVSystems": {
+      "SystemPVs": {
         "type": "array",
         "items": {
-          "$ref": "#/components/schemas/PVSystem"
+          "$ref": "#/components/schemas/SystemPV"
         },
         "x-ob-usage-tips": ""
       },
@@ -1545,7 +1545,7 @@
           },
           {
             "type": "object",
-            "description": "The status of the operation of the PVSystem",
+            "description": "The status of the operation of the SystemPV",
             "x-ob-item-type": "SystemStateItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -1562,7 +1562,7 @@
           },
           {
             "type": "object",
-            "description": "The status of the operation of the PVSystem",
+            "description": "The status of the operation of the SystemPV",
             "x-ob-item-type": "OperationalPhaseItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
@@ -3076,7 +3076,7 @@
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
-              "Value": "Attempt to set field Site.PVSystems[0].EnergyPredictions[0].EnergyAC.StartTime to invalid date format. ISO date format expected. ( YYYY-MM-DD )"
+              "Value": "Attempt to set field Site.SystemPVs[0].EnergyPredictions[0].EnergyAC.StartTime to invalid date format. ISO date format expected. ( YYYY-MM-DD )"
             },
             "x-ob-item-type-group": ""
           }
@@ -5361,7 +5361,7 @@
       },
       "PVArray": {
         "type": "object",
-        "description": "An array of modules within a PVSystem that have a common orientation. Sometimes referred to as 'Module Group'",
+        "description": "An array of modules within a SystemPV that have a common orientation. Sometimes referred to as 'Module Group'",
         "properties": {
           "PVStrings": {
             "$ref": "#/components/schemas/PVStrings"
@@ -5406,7 +5406,7 @@
       },
       "PVString": {
         "type": "object",
-        "description": "A string of Modules within a PVSystem",
+        "description": "A string of Modules within a SystemPV",
         "properties": {
           "Devices": {
             "$ref": "#/components/schemas/Devices"
@@ -5458,7 +5458,7 @@
       },
       "ProductLineItem": {
         "type": "object",
-        "description": "A product used within a PVSystem and the quantity of that product",
+        "description": "A product used within a SystemPV and the quantity of that product",
         "properties": {
           "Product": {
             "$ref": "#/components/schemas/Product"
@@ -9220,7 +9220,7 @@
           }
         ]
       },
-      "PVSystem": {
+      "SystemPV": {
         "allOf": [
           {
             "$ref": "#/components/schemas/System"
@@ -18632,7 +18632,7 @@
     "DERItemType": {
       "description": "",
       "enums": {
-        "PVSystem": {
+        "SystemPV": {
           "label": "",
           "description": ""
         },
@@ -20244,8 +20244,8 @@
           "label": "Site",
           "description": ""
         },
-        "PVSystem": {
-          "label": "PVSystem",
+        "SystemPV": {
+          "label": "SystemPV",
           "description": ""
         },
         "Structure": {
@@ -21790,8 +21790,8 @@
           "label": "Device",
           "description": ""
         },
-        "PVSystem": {
-          "label": "PVSystem",
+        "SystemPV": {
+          "label": "SystemPV",
           "description": ""
         },
         "Portfolio": {
@@ -21823,8 +21823,8 @@
           "label": "Portfolio",
           "description": ""
         },
-        "PVSystem": {
-          "label": "PVSystem",
+        "SystemPV": {
+          "label": "SystemPV",
           "description": ""
         },
         "Site": {
