@@ -4889,7 +4889,7 @@
             "type": "object",
             "description": "The identifier of the municipal authority. The municipal authority, for example, town, city or county, has jurisdiction to define local code requirements.",
             "x-ob-item-type": "IdentifierTypeItemType",
-            "x-ob-usage-tips": "",
+            "x-ob-usage-tips": "This identifier is assigned by the Orange Button Authority Having Jurisdiction (AHJ) Registry at https://ahjregistry.myorangebutton.com/ to support information exchange between data sources.",
             "x-ob-sample-value": {
               "Unit": "UUID",
               "Value": "15e50b0b-998b-4079-a276-d46f91fa897a"
@@ -9747,7 +9747,7 @@
             "description": "The identifier of the delegated AHJ. The delegated AHJ has the authority to issue permits for PV and Battery Systems within this jurisdiction.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
-            "x-ob-usage-tips": "",
+            "x-ob-usage-tips": "This identifier is assigned by the Orange Button Authority Having Jurisdiction (AHJ) Registry at https://ahjregistry.myorangebutton.com/ to support information exchange between data sources.",
             "x-ob-sample-value": {
               "Value": "3eca0f90-8948-42ab-82d8-ddd891f86166"
             }
@@ -10790,7 +10790,7 @@
             "description": "The identifier of the product",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
-            "x-ob-usage-tips": "",
+            "x-ob-usage-tips": "This identifier is assigned by the Orange Button Product Registry at https://productregistry.oballiance.org/ to support information exchange between data sources.",
             "x-ob-sample-value": {
               "Unit": "UUID",
               "Value": "d522ff95-43c2-41e5-83e1-911c1f3ad81f"
@@ -15995,7 +15995,7 @@
             "description": "The identifier of a manufacturer",
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-item-type-group": "",
-            "x-ob-usage-tips": "",
+            "x-ob-usage-tips": "This identifier will be assigned by the Orange Button Product Registry at https://productregistry.oballiance.org/ to support information exchange between data sources.",
             "x-ob-sample-value": {}
           }
         ]
