@@ -2330,9 +2330,6 @@
           "Location": {
             "$ref": "#/components/schemas/Location"
           },
-          "AnswerValue": {
-            "$ref": "#/components/schemas/AnswerValue"
-          },
           "TransactionLineID": {
             "$ref": "#/components/schemas/TransactionLineID"
           },
@@ -2415,23 +2412,6 @@
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
               "Value": "System Size (kW)?"
-            },
-            "x-ob-item-type-group": ""
-          }
-        ]
-      },
-      "AnswerValue": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/TaxonomyElementString"
-          },
-          {
-            "type": "object",
-            "description": "The value of the Checklist Result",
-            "x-ob-item-type": "StringItemType",
-            "x-ob-usage-tips": "Add units from the QuestionUnits Item Type. For Example, for a question that has an answer in Kilowatts, select QuestionUnits PowerItemType, then add unit \"Kilowatt\" to the AnswerValue.",
-            "x-ob-sample-value": {
-              "Value": "10.01"
             },
             "x-ob-item-type-group": ""
           }
@@ -3256,10 +3236,24 @@
         ]
       },
       "AnswerValues": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/AnswerValue"
-        }
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
+          },
+          {
+            "type": "object",
+            "description": "The values of the Checklist Result",
+            "x-ob-item-type": "StringItemType",
+            "x-ob-usage-tips": "Add units from the QuestionUnits Item Type. For Example, for a question that has an answer in Kilowatts, select QuestionUnits PowerItemType, then add unit \"Kilowatt\" to the AnswerValues.",
+            "x-ob-sample-value": {
+              "Value": [
+                "10.01",
+                "20.02"
+              ]
+            },
+            "x-ob-item-type-group": ""
+          }
+        ]
       },
       "AnswerOptions": {
         "allOf": [
