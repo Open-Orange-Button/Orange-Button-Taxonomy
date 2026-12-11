@@ -1515,12 +1515,12 @@
         "x-ob-usage-tips": ""
       },
       "Systems": {
-        "description": "An array that contains objects subclassing System. Set each object's SystemType to indicate the kind of system it is.",
+        "description": "An array that contains objects subclassing System. Set each object's SystemType to specify the kind of system.",
         "type": "array",
         "items": {
           "$ref": "#/components/schemas/System"
         },
-        "x-ob-usage-tips": "The Systems array can contain, for example, a SystemPV object with its SystemType set to \"PV\"."
+        "x-ob-usage-tips": "The Systems array can contain, for example, a SystemPV object with its SystemType set to \"PV\". The objects in the array may have different SystemType values."
       },
       "PVSystems": {
         "description": "Deprecated. Use Systems, an array that contains objects subclassing System. To express a SystemPV object in Systems, set SystemType to \"PV\".",
