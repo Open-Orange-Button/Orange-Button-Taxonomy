@@ -2330,9 +2330,6 @@
           "Location": {
             "$ref": "#/components/schemas/Location"
           },
-          "AnswerValue": {
-            "$ref": "#/components/schemas/AnswerValue"
-          },
           "TransactionLineID": {
             "$ref": "#/components/schemas/TransactionLineID"
           },
@@ -2415,23 +2412,6 @@
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
               "Value": "System Size (kW)?"
-            },
-            "x-ob-item-type-group": ""
-          }
-        ]
-      },
-      "AnswerValue": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/TaxonomyElementString"
-          },
-          {
-            "type": "object",
-            "description": "The value of the Checklist Result",
-            "x-ob-item-type": "StringItemType",
-            "x-ob-usage-tips": "Add units from the QuestionUnits Item Type. For Example, for a question that has an answer in Kilowatts, select QuestionUnits PowerItemType, then add unit \"Kilowatt\" to the AnswerValue.",
-            "x-ob-sample-value": {
-              "Value": "10.01"
             },
             "x-ob-item-type-group": ""
           }
@@ -3201,18 +3181,21 @@
           "$ref": "#/components/schemas/AHJInspection"
         }
       },
-      "PermitIssueMethod": {
+      "PermitIssueMethods": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "The method by which the permit is issued",
+            "description": "The methods by which the permit is issued",
             "x-ob-item-type": "PermitIssueMethodItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
-              "Value": "Email"
+              "Value": [
+                "Email",
+                "InPerson"
+              ]
             },
             "x-ob-item-type-group": ""
           }
@@ -3253,29 +3236,40 @@
         ]
       },
       "AnswerValues": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/AnswerValue"
-        }
-      },
-      "AnswerOptions": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/AnswerOption"
-        }
-      },
-      "AnswerOption": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "An option for the answer to a question",
+            "description": "The values of the Checklist Result",
+            "x-ob-item-type": "StringItemType",
+            "x-ob-usage-tips": "Add units from the QuestionUnits Item Type. For Example, for a question that has an answer in Kilowatts, select QuestionUnits PowerItemType, then add unit \"Kilowatt\" to the AnswerValues.",
+            "x-ob-sample-value": {
+              "Value": [
+                "10.01",
+                "20.02"
+              ]
+            },
+            "x-ob-item-type-group": ""
+          }
+        ]
+      },
+      "AnswerOptions": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
+          },
+          {
+            "type": "object",
+            "description": "The options for the answer to a question",
             "x-ob-item-type": "StringItemType",
             "x-ob-usage-tips": "Used for enumerated list values for selectable dropdown lists or multi-select questions",
             "x-ob-sample-value": {
-              "Value": "Customer Selection 1"
+              "Value": [
+                "Customer Selection 1",
+                "Customer Selection 2"
+              ]
             },
             "x-ob-item-type-group": ""
           }
@@ -3492,12 +3486,6 @@
             "x-ob-item-type-group": ""
           }
         ]
-      },
-      "PermitIssueMethods": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/PermitIssueMethod"
-        }
       },
       "Service": {
         "type": "object",
@@ -5809,14 +5797,14 @@
           }
         ]
       },
-      "Tag": {
+      "Tags": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "A tag, keyword or label.",
+            "description": "Tags, keywords or labels.",
             "x-ob-item-type": "StringItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
@@ -6520,12 +6508,6 @@
         "type": "array",
         "items": {
           "$ref": "#/components/schemas/Package"
-        }
-      },
-      "Tags": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/Tag"
         }
       },
       "WarrantyType": {
@@ -7624,12 +7606,6 @@
             }
           }
         ]
-      },
-      "EntityRoles": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/EntityRole"
-        }
       },
       "Installer": {
         "allOf": [
@@ -12539,26 +12515,20 @@
           "$ref": "#/components/schemas/FailureRecord"
         }
       },
-      "ExternalCondition": {
+      "ExternalConditions": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "An event or condition outside of a PV system that affects the PV system's operation or condition.",
+            "description": "Events or conditions outside of a PV system that affect the PV system's operation or condition.",
             "x-ob-item-type": "ExternalConditionItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {}
           }
         ]
-      },
-      "ExternalConditions": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/ExternalCondition"
-        }
       },
       "CryptographicKeyID": {
         "allOf": [
@@ -15172,10 +15142,19 @@
         }
       },
       "LineFrequencies": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/LineFrequency"
-        }
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
+          },
+          {
+            "type": "object",
+            "description": "Frequencies (Hz) of a AC power device or system. Nominal or Targeted Line Frequencies.",
+            "x-ob-item-type": "LineFrequencyItemType",
+            "x-ob-item-type-group": "",
+            "x-ob-usage-tips": "",
+            "x-ob-sample-value": {}
+          }
+        ]
       },
       "Rotation": {
         "allOf": [
@@ -15662,8 +15641,8 @@
             "type": "object",
             "description": "An event outside the control of a system or device.",
             "properties": {
-              "ExternalCondition": {
-                "$ref": "#/components/schemas/ExternalCondition"
+              "ExternalConditions": {
+                "$ref": "#/components/schemas/ExternalConditions"
               }
             }
           }
