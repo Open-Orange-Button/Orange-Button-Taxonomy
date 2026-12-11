@@ -12587,26 +12587,20 @@
           "$ref": "#/components/schemas/FailureRecord"
         }
       },
-      "ExternalCondition": {
+      "ExternalConditions": {
         "allOf": [
           {
-            "$ref": "#/components/schemas/TaxonomyElementString"
+            "$ref": "#/components/schemas/TaxonomyElementArrayString"
           },
           {
             "type": "object",
-            "description": "An event or condition outside of a PV system that affects the PV system's operation or condition.",
+            "description": "Events or conditions outside of a PV system that affect the PV system's operation or condition.",
             "x-ob-item-type": "ExternalConditionItemType",
             "x-ob-item-type-group": "",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {}
           }
         ]
-      },
-      "ExternalConditions": {
-        "type": "array",
-        "items": {
-          "$ref": "#/components/schemas/ExternalCondition"
-        }
       },
       "CryptographicKeyID": {
         "allOf": [
@@ -15710,8 +15704,8 @@
             "type": "object",
             "description": "An event outside the control of a system or device.",
             "properties": {
-              "ExternalCondition": {
-                "$ref": "#/components/schemas/ExternalCondition"
+              "ExternalConditions": {
+                "$ref": "#/components/schemas/ExternalConditions"
               }
             }
           }
