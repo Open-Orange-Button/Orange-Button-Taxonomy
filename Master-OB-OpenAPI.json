@@ -490,14 +490,14 @@
           "AlternativeIdentifiers": {
             "$ref": "#/components/schemas/AlternativeIdentifiers"
           },
-          "Systems": {
-            "$ref": "#/components/schemas/Systems"
+          "BatterySystems": {
+            "$ref": "#/components/schemas/BatterySystems"
           },
           "PVSystems": {
             "$ref": "#/components/schemas/PVSystems"
           },
-          "BatterySystems": {
-            "$ref": "#/components/schemas/BatterySystems"
+          "Systems": {
+            "$ref": "#/components/schemas/Systems"
           },
           "CustomElements": {
             "$ref": "#/components/schemas/CustomElements"
