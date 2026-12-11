@@ -7389,6 +7389,7 @@
             "x-ob-item-type": "IdentifierTypeItemType",
             "x-ob-usage-tips": "",
             "x-ob-sample-value": {
+              "Unit": "LEI",
               "Value": "254900HROIFWPRGM1V77"
             },
             "x-ob-item-type-group": ""
